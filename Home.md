@@ -2,7 +2,7 @@ Electronic Stability Control for Vehicle Dynamics.
 
 ## Overview
   
-![Error](https://github.com/oishikm/electronic-stability-control/blob/master/img-src/ESControl-Initial.drawio.png)
+![Error](https://github.com/oishikm/electronic-stability-control/blob/master/img/ESControl-Initial.drawio.png)
   
 ***Core Physics Engine (CPE)*** senses/calculates and provides telemetry of vehicle.  
 It is also capable of controlling active components in the vehicle that can alter vehicle dynamics to adhere to ideal trajectory.  
