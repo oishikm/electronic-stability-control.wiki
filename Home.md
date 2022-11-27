@@ -33,3 +33,35 @@ For example, following are some CVs and their possible meanings:
 - -2*i* + 0*j* + 0*k* -> decreasing the speed by 2km/h,  
 - 0*i* - 5*j* + 0*k* -> turning left by 5 degrees,  
 - 0*i* + 5*j* + 0*k* -> turning right by 5 degrees.
+
+## Available Configuartions for Core Physics Engine
+
+File is at cfg/cpe.cfg
+
+* **start_coord**  
+    * *Description*  
+        Starting co-ordinates. Cartesian, 3D.  
+    * *Default Value*  
+        {0,0,0}  
+
+* **finish_coord**  
+    * *Description*   
+        Finishing co-ordinates. Cartesian, 3D.  
+    * *Default Value*  
+        {50,50,50}  
+
+* **target_time**  
+    * *Description*  
+        Target running time. Seconds (s).  
+    * *Default Value*  
+        50  
+
+## Available Configuartions for Random Influence Engine
+
+File is at cfg/rie.cfg
+
+* **strength**
+    * *Description*  
+        Maximum strength of external influence.
+    * *Default Value*  
+        0.2
